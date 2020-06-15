@@ -5,3 +5,5 @@ Day 1 Notes:
 2. Github Account: ChenzhengLiao
 
 3. Github Repo and Wiki
+
+4. Never put a space in a file or a folder name.
