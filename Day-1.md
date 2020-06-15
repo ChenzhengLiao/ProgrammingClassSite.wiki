@@ -1,5 +1,7 @@
 Day 1 Notes:
 
-Gameof5 Link: https://gameof5.com/d.html#!/?teacher=9KXHxUezF3PDUdZgoG4optm4p6V2&cname=SummerIntro
+1. Gameof5 Link: https://gameof5.com/d.html#!/?teacher=9KXHxUezF3PDUdZgoG4optm4p6V2&cname=SummerIntro
 
-Github Account: ChenzhengLiao
+2. Github Account: ChenzhengLiao
+
+3. Github Repo and Wiki
