@@ -7,3 +7,5 @@ Day 1 Notes:
 3. Github Repo and Wiki
 
 4. Never put a space in a file or a folder name.
+
+5. Create a work folder on Mac. This will be where my files go later.
