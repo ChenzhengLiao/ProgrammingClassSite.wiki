@@ -30,3 +30,8 @@ console.log("lesser");
 console.log("0");
 }
 ```
+
+5. Math in Javascript follows the order of operations: BEDMAS
+
+6. Common math and comparison operators:
+>,<, = (assign value to a variable), == (test equality), != (not equal), * (multiply), / (division)
